@@ -6,3 +6,8 @@ frontend/macos/ParrotApp/.build/
 __pycache__/
 *.py[cod]
 *.log
+
+# Secrets and local agent settings
+.claude/
+.env
+settings.local.json
